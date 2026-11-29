@@ -1755,6 +1755,12 @@ import shutil, os
 os.makedirs(os.path.dirname(CANVAS), exist_ok=True)
 shutil.copy(OUT, CANVAS)
 
+# ── Export scanner data JSON (used by email_summary.py) ──────────────────────
+DATA_JSON = "/Users/patmaverick/.openclaw/workspace/stock_scanner/scanner_data.json"
+with open(DATA_JSON, "w", encoding="utf-8") as _jf:
+    json.dump({"updated": now_str, "tiers": tier_results}, _jf)
+print(f"→ Scanner data: {DATA_JSON}")
+
 total = len(all_results)
 print(f"\n✅ Done! {total} stocks successfully processed across {len(tier_results)} tiers")
 for cat in CAT_ORDER:

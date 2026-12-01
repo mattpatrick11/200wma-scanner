@@ -1,6 +1,6 @@
 {
   "starting_capital": 100000.0,
-  "cash": 7828.6299999999965,
+  "cash": 8487.229999999996,
   "holdings": [
     {
       "ticker": "SPGI",
@@ -124,17 +124,6 @@
       "reason": "Trading right at its 200-WMA (+2.8%) \u2014 ideal Buy Zone entry in the Fixed Income sector. Opened 54 shares @ $91.18."
     },
     {
-      "ticker": "HON",
-      "name": "Honeywell Intl.",
-      "sector": "Industrials",
-      "shares": 24,
-      "entry_price": 202.18,
-      "entry_date": "2026-09-11",
-      "entry_pct_vs_wma": 0.34,
-      "entry_category": "buy_zone",
-      "reason": "Trading right at its 200-WMA (+0.3%) \u2014 ideal Buy Zone entry in the Industrials sector. P/E 7.9x \u2014 value territory. Opened 24 shares @ $202.18."
-    },
-    {
       "ticker": "RBLX",
       "name": "Roblox Corp.",
       "sector": "Communication",
@@ -221,6 +210,17 @@
       "entry_pct_vs_wma": -6.25,
       "entry_category": "undervalued",
       "reason": "Trading 6.2% below its 200-WMA (Undervalued) in the Real Estate sector \u2014 conviction buy near the average. Opened 59 shares @ $84.56."
+    },
+    {
+      "ticker": "UPS",
+      "name": "United Parcel Service",
+      "sector": "Industrials",
+      "shares": 43,
+      "entry_price": 115.16,
+      "entry_date": "2026-12-01",
+      "entry_pct_vs_wma": 2.05,
+      "entry_category": "buy_zone",
+      "reason": "Trading right at its 200-WMA (+2.0%) \u2014 ideal Buy Zone entry in the Industrials sector. P/E 22.0x \u2014 fairly priced. Opened 43 shares @ $115.16."
     }
   ],
   "trades": [
@@ -631,6 +631,30 @@
       "gain_loss_pct": null,
       "reason": "Trading 6.2% below its 200-WMA (Undervalued) in the Real Estate sector \u2014 conviction buy near the average. Opened 59 shares @ $84.56.",
       "pct_vs_wma": -6.25
+    },
+    {
+      "date": "2026-12-01",
+      "action": "SELL",
+      "ticker": "HON",
+      "name": "Honeywell Intl.",
+      "shares": 24,
+      "price": 233.77,
+      "total": 5610.48,
+      "gain_loss_pct": 15.62,
+      "reason": "HON reached Extended territory (+15.6% above 200-WMA). 200-WMA thesis complete. Closed 24 shares for 15.6% profit ($202.18 \u2192 $233.77).",
+      "pct_vs_wma": 15.56
+    },
+    {
+      "date": "2026-12-01",
+      "action": "BUY",
+      "ticker": "UPS",
+      "name": "United Parcel Service",
+      "shares": 43,
+      "price": 115.16,
+      "total": 4951.88,
+      "gain_loss_pct": null,
+      "reason": "Trading right at its 200-WMA (+2.0%) \u2014 ideal Buy Zone entry in the Industrials sector. P/E 22.0x \u2014 fairly priced. Opened 43 shares @ $115.16.",
+      "pct_vs_wma": 2.05
     }
   ],
   "inception_date": "2026-08-14",
@@ -1374,10 +1398,10 @@
     },
     {
       "date": "2026-12-01",
-      "total_value": 99951.52,
-      "cash": 7828.63,
-      "invested": 92122.89,
-      "benchmark_value": 94446.02
+      "total_value": 100192.05,
+      "cash": 8487.23,
+      "invested": 91704.82,
+      "benchmark_value": 95180.54
     }
   ]
 }

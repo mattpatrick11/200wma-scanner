@@ -1504,10 +1504,10 @@
     },
     {
       "date": "2026-12-16",
-      "total_value": 97622.64,
+      "total_value": 97580.3,
       "cash": 15136.53,
-      "invested": 82486.11,
-      "benchmark_value": 88730.96
+      "invested": 82443.77,
+      "benchmark_value": 89297.96
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "starting_capital": 100000.0,
-  "cash": 15136.529999999995,
+  "cash": 10166.129999999994,
   "holdings": [
     {
       "ticker": "SPGI",
@@ -210,6 +210,17 @@
       "entry_pct_vs_wma": 2.05,
       "entry_category": "buy_zone",
       "reason": "Trading right at its 200-WMA (+2.0%) \u2014 ideal Buy Zone entry in the Industrials sector. P/E 22.0x \u2014 fairly priced. Opened 43 shares @ $115.16."
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "sector": "Communication",
+      "shares": 152,
+      "entry_price": 32.7,
+      "entry_date": "2026-12-21",
+      "entry_pct_vs_wma": -4.32,
+      "entry_category": "undervalued",
+      "reason": "Trading 4.3% below its 200-WMA (Undervalued) in the Communication sector \u2014 conviction buy near the average. Opened 152 shares @ $32.70."
     }
   ],
   "trades": [
@@ -656,6 +667,18 @@
       "gain_loss_pct": 33.77,
       "reason": "RBLX reached Extended territory (+19.1% above 200-WMA). 200-WMA thesis complete. Closed 98 shares for 33.8% profit ($50.72 \u2192 $67.85).",
       "pct_vs_wma": 19.05
+    },
+    {
+      "date": "2026-12-21",
+      "action": "BUY",
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "shares": 152,
+      "price": 32.7,
+      "total": 4970.4,
+      "gain_loss_pct": null,
+      "reason": "Trading 4.3% below its 200-WMA (Undervalued) in the Communication sector \u2014 conviction buy near the average. Opened 152 shares @ $32.70.",
+      "pct_vs_wma": -4.32
     }
   ],
   "inception_date": "2026-08-14",
@@ -1539,10 +1562,10 @@
     },
     {
       "date": "2026-12-21",
-      "total_value": 100447.55,
-      "cash": 15136.53,
-      "invested": 85311.02,
-      "benchmark_value": 93733.41
+      "total_value": 99758.98,
+      "cash": 10166.13,
+      "invested": 89592.85,
+      "benchmark_value": 93920.26
     }
   ]
 }

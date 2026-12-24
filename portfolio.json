@@ -682,7 +682,7 @@
     }
   ],
   "inception_date": "2026-08-14",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "benchmark_spy_entry": 776.02,
   "daily_values": [
     {
@@ -1580,6 +1580,13 @@
       "cash": 10166.13,
       "invested": 89804.6,
       "benchmark_value": 94105.82
+    },
+    {
+      "date": "2026-12-24",
+      "total_value": 100266.0,
+      "cash": 10166.13,
+      "invested": 90099.87,
+      "benchmark_value": 94641.89
     }
   ]
 }

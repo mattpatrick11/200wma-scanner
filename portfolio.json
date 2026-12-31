@@ -682,7 +682,7 @@
     }
   ],
   "inception_date": "2026-08-14",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "benchmark_spy_entry": 776.02,
   "daily_values": [
     {
@@ -1625,10 +1625,17 @@
     },
     {
       "date": "2026-12-30",
-      "total_value": 99455.82,
+      "total_value": 97910.51,
       "cash": 10166.13,
-      "invested": 89289.69,
-      "benchmark_value": 94877.71
+      "invested": 87744.38,
+      "benchmark_value": 94259.17
+    },
+    {
+      "date": "2026-12-31",
+      "total_value": 97608.34,
+      "cash": 10166.13,
+      "invested": 87442.21,
+      "benchmark_value": 94019.48
     }
   ]
 }
